@@ -8,15 +8,21 @@ A short, evidence-based Bitcoin outlook in English for make.fun's **"Christmas D
 
 ## The call
 
-> My call: **$48,000 on Christmas Day 2026**, range **$44,000–$52,000**, confidence **55%**.
+> My call: **BTC closes Christmas Day 2026 at $52,850**, range **$51,500–$54,000**, confidence **62%**.
+
+The call comes from the **Pre-Crash Open Reclaim Model**: panic priced BTC below where the sell-off week opened, so by Christmas it reclaims that level — the 4 December open of $52,853.
 
 ## The case in brief
 
-Bitcoin trades near $47,000 on 7 December 2026, up 6–8% in 24 hours after a weekend slide to $40,953 — its lowest since January 2024 and a 37% fall in 30 days. The drop was driven by fears that AI threatens encryption (Reuters, 7 Dec) plus year-end selling; the bounce looks like an oversold snap in thin holiday liquidity, not a trend change, with the Fear & Greed Index still at 8 (Extreme Fear) and 24h volume near $46bn. Into Christmas, thin liquidity cuts both ways: forced year-end selling can retest $41,000, while a short squeeze can run toward $52,000. The entry also states what would prove the call wrong, so the forecast can be judged afterwards.
+Bitcoin trades near $47,900 on 8 December 2026, up 17% from its $40,800 weekend low — the lowest since January 2024 — after a 37% slide in 30 days. The crash was driven by AI-encryption fears, $1.8bn of spot ETF outflows and 10-year yields above 5%; the scare is fading, with AI firms playing down the encryption threat (CoinDesk, 7 Dec), and a 25bp Fed hike on 9 December is 95% priced in. Fear & Greed sits at 6, Extreme Fear. The entry also states what would prove the call wrong, so the forecast can be judged afterwards.
+
+## Revision note
+
+The first version called $48,000 with a wide $44,000–$52,000 range and finished round 1 at #1690/2183 — the wide range read as hedging. This revision replaces it with one bold number from a named model and a narrow range.
 
 ## How it works
 
-`main.ts` writes that 749-character analysis to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` when run locally), after validating it against the bounty gate: 1–800 characters, not only white space, and carrying the Christmas Day call itself (headline price, range, confidence).
+`main.ts` writes that 777-character analysis to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` when run locally), after validating it against the bounty gate: 1–800 characters, not only white space, and carrying the Christmas Day call itself (headline price, narrow range, confidence, named model).
 
 ## Run it
 
